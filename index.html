@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home/X</title>
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="css/input.css">
+
+</head>
+
+<body class="bg-black text-white h-screen overflow-hidden">
+    <div class="flex md:container mx-auto h-full">
+        <div class="first w-[15%] md:w-[25%] shrink-0">
+            <div class="sidebar flex items-start md:items-center flex-col sticky top-0">
+                <div class="logo invert my-4 ml-4.25 md:mr-33">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"
+                        class="w-8 m-auto r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk">
+                        <g>
+                            <path
+                                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                            </path>
+                        </g>
+                    </svg>
+                </div>
+
+                <ul class="flex flex-col text-xl space-y-3 md:w-1/2 font-bolder w-full">
+                    <li
+                        class="flex justify-start items-center gap-3 w-full hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            home
+                        </span>
+                        <span class="hidden md:block">Home</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            search
+                        </span>
+                        <span class="hidden md:block">Explore</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            notifications
+                        </span>
+                        <span class="hidden md:block">Notifications</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            person_add
+                        </span>
+                        <span class="hidden md:block">Follow</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            mail
+                        </span>
+                        <span class="hidden md:block">Chat</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            planet
+                        </span>
+                        <span class="hidden md:block">Grok</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            bookmark
+                        </span>
+                        <span class="hidden md:block">Bookmarks</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            group
+                        </span>
+                        <span class="hidden md:block">Communities</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <div class="logo invert">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"
+                                class="w-8 r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk">
+                                <g>
+                                    <path
+                                        d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                                    </path>
+                                </g>
+                            </svg>
+                        </div>
+                        <span class="hidden md:block">Premium</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            person
+                        </span>
+                        <span class="hidden md:block">Profile</span>
+                    </li>
+
+                    <li
+                        class="flex justify-start items-center gap-3 w-fit hover:bg-[#181818] hover:rounded-full hover:cursor-pointer px-5 py-[1] hover:px-6">
+                        <span class="material-symbols-outlined !text-3xl">
+                            more_horiz
+                        </span>
+                        <span class="hidden md:block">More</span>
+                    </li>
+                    <div class="button text-center mt-5 mr-30">
+                        <button
+                            class="hidden md:block bg-white text-black text-l font-bold py-3 px-20 rounded-full transition hover:bg-gray-200">
+                            Post
+                        </button>
+
+                        <button class="flex md:hidden bg-white text-black font-bold ml-3 p-2 rounded-full items-center">
+                            <span class="material-symbols-outlined text-xl">
+                                edit_note
+                            </span>
+                        </button>
+                    </div>
+                </ul>
+
+                <div class="userprofile w-62.5 hidden md:flex rounded-full hover:bg-[#181818] p-2 mt-5 ml-12">
+                    <div class="flex gap-8 min-w-0 ">
+                        <img class="dp w-10 h-10 rounded-full"
+                            src="https://pbs.twimg.com/profile_images/1797865520420765696/bSjD6eiz_bigger.jpg"
+                            alt="profile">
+
+                        <div class="flex flex-col truncate">
+                            <div class="name text-lg font-bold cursor-pointer truncate">
+                                ℍ𝔸ℝ𝕄𝔸ℕ
+                            </div>
+
+                            <div class="id text-xs cursor-pointer text-gray-600 truncate">
+                                @HARMAN7997
+                            </div>
+                        </div>
+                        <div>
+                            <span class="material-symbols-outlined mt-3">
+                                more_horiz
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="second w-85 ml-0 md:w-[45%] border border-x-gray-600 border-y-black h-full overflow-y-auto no-scrollbar">
+            <div class="top flex p-3 w-full sticky top-0 bg-black backdrop-blur-3xl opacity-90">
+                <div class="absolute h-1 w-17 rounded-full bg-[#1D9BF0] bottom-0 md:left-[21%] left-[16%]"></div>
+                <div class="left w-1/2 flex justify-center font-bold text-lg">For You</div>
+                <div class="right w-1/2 flex justify-center font-bold text-lg">Following</div>
+            </div>
+
+            <div class="h-px w-full bg-gray-700"></div>
+
+            <div class="whatishapp flex m-4 gap-3">
+                <div class="img shrink-0">
+                    <img src="https://pbs.twimg.com/profile_images/1797865520420765696/bSjD6eiz_bigger.jpg"
+                        alt="profile" class="rounded-full h-11 w-12 m-2 cursor-pointer">
+                </div>
+                <div class="w-full">
+                    <input class="w-full h-7 my-3 outline-none text-xl" type="text" placeholder="What's Happening?">
+
+                    <div class="text-sky-500 flex items-center text-sm gap-2 w-full">
+                        <span class="material-symbols-outlined">
+                            globe_uk
+                        </span>
+                        <span class="font-bolder">Everyone can reply</span>
+                    </div>
+
+                    <div class="w-full h-[0.2px] bg-gray-400 my-3"></div>
+
+                    <div class="flex justify-between">
+                        <div class="icons items-center flex gap-2 text-sky-500">
+                            <span class="material-symbols-outlined cursor-pointer">
+                                photo
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                gif
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                planet
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                voting_chip
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                mood
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                calendar_clock
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                location_on
+                            </span>
+                        </div>
+                        <div class="postbtn">
+                            <button
+                                class=" bg-white text-black text-l font-bold py-1 px-5 rounded-full transition hover:bg-gray-200">
+                                Post
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="posts">
+                <div class="post border border-y-gray-600 border-x-0">
+                    <div class="flex">
+                        <div class="img m-4 cursor-pointer shrink-0">
+                            <img class="w-12 md:w-16 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/1833050358479826944/A2qj0e6Z_bigger.jpg"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold cursor-pointer">
+                                NO CONTEXT HUMANS</span>
+                            <span class="text-gray-500 cursor-pointer">
+                                @HumansNoContext
+                            </span>
+
+                            <span class="text-gray-500">
+                                .
+                            </span>
+                            <span class="text-gray-500 hover:underline cursor-pointer">
+                                15h
+                            </span>
+                            <div class="caption">what do you say?</div>
+                            <div class="postimg mx-3 ml-0 mt-2">
+                                <img class="rounded-lg"
+                                    src="https://pbs.twimg.com/media/G-WGxt-XMAAWYTX?format=jpg&name=small" alt="">
+                            </div>
+
+                            <div class="icons flex my-2 justify-around text-[#595D62] ">
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        mode_comment
+                                    </span>73
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#00BA7C] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#071A14] hover:rounded-full p-2">
+                                        repeat
+                                    </span>1.6k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#F91880] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#200914] hover:rounded-full p-2">
+                                        favorite
+                                    </span>15k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 p-1 rounded-full">
+                                    <span class="material-symbols-outlined hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        bar_chart
+                                    </span>271k
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="flex">
+                        <div class="img m-4 cursor-pointer shrink-0">
+                            <img class="w-12 md:w-16 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/1981742797288787968/s6S5ulOX_bigger.jpg"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold cursor-pointer">
+                                Every Movie Plug</span>
+                            <span class="text-gray-500 cursor-pointer">
+                                @everymovieplug
+                            </span>
+
+                            <span class="text-gray-500">
+                                .
+                            </span>
+                            <span class="text-gray-500 hover:underline cursor-pointer">
+                                18h
+                            </span>
+                            <div class="caption">Tommy Shelby once said,</div>
+                            <div class="postimg mx-3 ml-0 mt-2">
+                                <img class="rounded-lg"
+                                    src="https://pbs.twimg.com/media/G-VlpEGWMAA8_IV?format=jpg&name=small" alt="">
+                            </div>
+
+                            <div class="icons flex my-2 justify-around text-[#595D62] ">
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 rounded-full p-1">
+                                    <span class="material-symbols-outlined  hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        mode_comment
+                                    </span>43
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#00BA7C] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#071A14] hover:rounded-full p-2">
+                                        repeat
+                                    </span>765
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#F91880] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#200914] hover:rounded-full p-2">
+                                        favorite
+                                    </span>12k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 p-1 rounded-full">
+                                    <span class="material-symbols-outlined hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        bar_chart
+                                    </span>123k
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="post">
+                    <div class="flex">
+                        <div class="img m-4 cursor-pointer shrink-0">
+                            <img class="w-12 md:w-16 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/1508471348225445894/BXKkR232_bigger.jpg"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold cursor-pointer">
+                                Noah Cat</span>
+                            <span class="text-gray-500 cursor-pointer">
+                                @Cartidise
+                            </span>
+
+                            <span class="text-gray-500">
+                                .
+                            </span>
+                            <span class="text-gray-500 hover:underline cursor-pointer">
+                                14h
+                            </span>
+                            <div class="caption">hi</div>
+                            <div class="postimg mx-3 ml-0 mt-2">
+                                <img class="rounded-lg"
+                                    src="https://pbs.twimg.com/media/G-WpNaAboAAM70U?format=jpg&name=small" alt="">
+                            </div>
+
+                            <div class="icons flex my-2 justify-around text-[#595D62] ">
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 rounded-full p-1">
+                                    <span class="material-symbols-outlined  hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        mode_comment
+                                    </span>12
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#00BA7C] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#071A14] hover:rounded-full p-2">
+                                        repeat
+                                    </span>12
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#F91880] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#200914] hover:rounded-full p-2">
+                                        favorite
+                                    </span>15.6k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 p-1 rounded-full">
+                                    <span class="material-symbols-outlined hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        bar_chart
+                                    </span>87k
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="flex">
+                        <div class="img m-4 cursor-pointer shrink-0">
+                            <img class="w-12 md:w-16 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/1942236962154565632/Gv2xXo1S_bigger.jpg"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold cursor-pointer">
+                                विक्रम 𝘬ꪊꪑꪖ𝘳 🥑🪼</span>
+                            <span class="text-gray-500 cursor-pointer">
+                                @printf_meme_
+                            </span>
+
+                            <span class="text-gray-500">
+                                .
+                            </span>
+                            <span class="text-gray-500 hover:underline cursor-pointer">
+                                12h
+                            </span>
+                            <div class="caption">real 🙂 ones always remain alone.</div>
+                            <div class="postimg mx-3 ml-0 mt-2">
+                                <img class="rounded-lg" src="blob:https://x.com/9035c607-7d15-455a-945f-45a38c958a4c"
+                                    alt="">
+                            </div>
+
+                            <div class="icons flex my-2 justify-around text-[#595D62] ">
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 rounded-full p-1">
+                                    <span class="material-symbols-outlined  hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        mode_comment
+                                    </span>73
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#00BA7C] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#071A14] hover:rounded-full p-2">
+                                        repeat
+                                    </span>1.6k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-[#F91880] rounded-full p-1">
+                                    <span class="material-symbols-outlined hover:bg-[#200914] hover:rounded-full p-2">
+                                        favorite
+                                    </span>15k
+                                </div>
+                                <div
+                                    class="icon flex items-center justify-center cursor-pointer hover:text-blue-500 p-1 rounded-full">
+                                    <span class="material-symbols-outlined hover:bg-[#0A171F] hover:rounded-full p-2">
+                                        bar_chart
+                                    </span>271k
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="third w-[30%] hidden md:block h-full overflow-y-auto relative no-scrollbar">
+            <div class="search m-3 z-10 sticky top-0">
+                <input type="text" class="bg-black border text-white  rounded-full px-4 py-2 w-3/4"
+                    placeholder="Search">
+
+            </div>
+
+            <div class="whats  m-3 py-5 bg-#080808 border border-[#595D62] rounded-xl space-y-3 w-3/4">
+                <h1 class="text-xl font-bold px-3">What's Happening</h1>
+                <div class="item px-3 p-3 hover:bg-[#16181c] cursor-pointer">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">US captured Nicolas Maduro</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+
+                <div class="item px-3 p-3 hover:bg-[#16181c] cursor-pointer">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">Google Cloud Arcade</div>
+                    <div class="text-sm text-gray-200">12k Posts</div>
+                </div>
+
+                <div class="item px-3 p-3 hover:bg-[#16181c] cursor-pointer">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">Be aware from cyber frauds</div>
+                    <div class="text-sm text-gray-200">9k Posts</div>
+                </div>
+
+                <div class="item px-3 p-3 hover:bg-[#16181c] cursor-pointer">
+                    <div class="text-sm text-gray-200">Trending in India</div>
+                    <div class="font-bold">Falcon 9</div>
+                    <div class="text-sm text-gray-200">122k Posts</div>
+                </div>
+            </div>
+
+            <div class="who  m-3 py-5 bg-#080808 border border-[#595D62] w-3/4 rounded-xl space-y-3">
+                <h1 class="text-xl font-bold px-3">Who To Follow</h1>
+                <div class="item px-3 p-2 space-y-2">
+                    <div
+                        class="card flex justify-between items-center w-full hover:bg-[#080808] hover:p-3 hover:rounded-full">
+                        <div class="flex gap-2 min-w-0 ">
+                            <img class="dp w-10 h-9 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/2008546467615580160/57KcqsTA_200x200.jpg"
+                                alt="profile">
+
+                            <div class="flex flex-col truncate">
+                                <div class="name font-bold cursor-pointer truncate">
+                                    Elon Musk
+                                </div>
+
+                                <div class="id text-xs cursor-pointer text-gray-600 truncate">
+                                    @elonmusk
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="button">
+                            <button
+                                class="bg-white text-black text-sm font-bold py-1 px-3 rounded-full hover:bg-gray-200 transition">
+                                Follow
+                            </button>
+                        </div>
+                    </div>
+
+                    <div
+                        class="card flex justify-between items-center w-full hover:bg-[#080808] hover:p-3 hover:rounded-full">
+                        <div class="flex gap-2 min-w-0"> <img class="dp w-10 h-9 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/1321163587679784960/0ZxKlEKB_bigger.jpg"
+                                alt="profile">
+
+                            <div class="flex flex-col truncate">
+                                <div class="name font-bold cursor-pointer truncate">
+                                    NASA
+                                </div>
+
+                                <div class="id text-xs cursor-pointer text-gray-600 truncate">
+                                    @NASA
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="button">
+                            <button
+                                class="bg-white text-black text-sm font-bold py-1 px-3 rounded-full hover:bg-gray-200 transition">
+                                Follow
+                            </button>
+                        </div>
+                    </div>
+
+                    <div
+                        class="card flex justify-between items-center w-full hover:bg-[#080808] hover:p-3 hover:rounded-full">
+                        <div class="flex gap-2 min-w-0"> <img class="dp w-10 h-9 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/1887763323464146945/5HdM0_7C_bigger.jpg"
+                                alt="profile">
+
+                            <div class="flex flex-col truncate">
+                                <div class="name font-bold cursor-pointer truncate">
+                                    Andrew Tate
+                                </div>
+
+                                <div class="id text-xs cursor-pointer text-gray-600 truncate">
+                                    @Cobratate
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="button">
+                            <button
+                                class="bg-white text-black text-sm font-bold py-1 px-3 rounded-full hover:bg-gray-200 transition">
+                                Follow
+                            </button>
+                        </div>
+                    </div>
+
+                    <div
+                        class="card flex justify-between items-center w-full hover:bg-[#080808] hover:p-3 hover:rounded-full">
+                        <div class="flex gap-2 min-w-0"> <img class="dp w-10 h-9 rounded-full"
+                                src="https://pbs.twimg.com/profile_images/1834328195904282624/_CAUqMol_bigger.jpg"
+                                alt="profile">
+
+                            <div class="flex flex-col truncate">
+                                <div class="name font-bold cursor-pointer truncate">
+                                    Marvel Entertainment
+                                </div>
+
+                                <div class="id text-xs cursor-pointer text-gray-600 truncate">
+                                    @marvel
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="button">
+                            <button
+                                class="bg-white text-black text-sm font-bold py-1 px-3 rounded-full hover:bg-gray-200 transition">
+                                Follow
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="text-blue-600 ml-3 text-sm  hover:underline hover:cursor-pointer">Show More</div>
+            </div>
+
+            <div class="terms text-xs text-gray-600 flex w-3/4">
+                <span class="hover:underline cursor-pointer mr-2">Terms of Service </span>
+                <span class="hover:underline cursor-pointer mr-2"> Privacy Policy </span>
+                <span class="hover:underline cursor-pointer mr-2"> Cookie Policy</span>
+                <span class="hover:underline cursor-pointer mr-2"> Ads info</span>
+                <span class="hover:underline cursor-pointer mr-2"> More</span>
+                <span class="hover:underline cursor-pointer mr-2"> Ads info</span>
+                <span class="mr-2">© 2026 X Corp.</span>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
